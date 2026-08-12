@@ -89,9 +89,11 @@ import bodyParser from 'body-parser';
 app.use(bodyParser).urlencoded({ extended: true }));
 app.use(passport.initialize());
 
-app.post('/login', 
+app.post(
+  '/login', 
   passport.authenticate('local', { failureRedirect: '/login' }),
   function(req, res) {
     res.redirect('/');
-  });
+  }
+);
 ```
