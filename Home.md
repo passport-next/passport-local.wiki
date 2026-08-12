@@ -84,7 +84,9 @@ For example, as route middleware in an [Express](http://expressjs.com/)
 application:
 
 ```js
-app.use(require('body-parser').urlencoded({ extended: true }));
+import bodyParser from 'body-parser';
+
+app.use(bodyParser).urlencoded({ extended: true }));
 app.use(passport.initialize());
 
 app.post('/login', 
